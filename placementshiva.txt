@@ -1,0 +1,3393 @@
+class Squareroot {
+    public int bulbSwitch(int n) {
+        return(int)Math.sqrt(n);
+    }
+}
+
+----------------------------------------
+
+
+codedpad.com definition
+
+
+Data Types 
+------------------
+In Java, the data types can be categorized into two main groups: Primitive Data Types and Reference Data Types.
+
+Primitive Data Types:
+---------------------------------
+byte:  Range: -128 to 127. Size - 1 byte. Default value is 0.
+short: Range: -32,768 to 32,767. Size - 2 bytes. Default value is 0.
+int:  Range: -2^31 to 2^31 (-2,147,483,648 to 2,147,483,647). Size - 4 bytes [214 crore, 74 laks 83 thousand 6 hundred and 47]. Default value is 0.
+long: Range: -2^63 to 2^63 (-9,223,372,036,854,775,808 to 9,223,372,036,854,775,807)  . Size 8 bytes . Default value is 0L.
+                       [Nine quintillion two hundred twenty-three quadrillion three hundred seventy-two trillion thirty-six billion eight hundred fifty-four million seven hundred seventy-five thousand eight hundred seven.]
+float:  It typically provides around 6-7 decimal digits of precision Example: 3.14f. Size - 4 bytes. Default value is 0.0f.
+double: It typically provides around 15 decimal digits of precision. Example: 3.14. Size - 8 bytes. Default value is 0.0d.
+char: 16-bit Unicode character. Size - 2 bytes.  Default value is '\u0000' (represents the null character).
+boolean: Represents true or false. Not precisely defined, but it's commonly considered to be implementation-dependent. Default value is false.
+
+Reference Data Types: [non-primitive]
+------------------------------------ 
+Class Types: Custom-defined data types using classes.
+Array Types: Arrays that can hold multiple values of the same type.
+Interface Types: Interface references.
+Enum Types: Enumeration types introduced in Java 5, used to define collections of constants. 
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+-----------------------------------------------
+
+
+                                     Arithimetic operation 
+
+
+import java.util.*;
+class Arithimetic {
+    public static void main(String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int a = 60;
+        int b = 13;
+        int c,d,e,f ;
+        c = a & b;
+        d = a | b;
+        e = a ^ b;
+        f = ~a;
+        System.out.println("Ans is :"+c);
+        System.out.println("Ans is :"+d);
+        System.out.println("Ans is :"+e);
+        System.out.println("Ans is :"+f);
+    }
+}
+
+
+---------------------------------
+
+
+Area calculations 
+
+
+
+import java.util.*;
+class Arithimetic {
+    public static void main(String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int a = 60;
+        int b = 13;
+        int c,d,e,f ;
+        c = a & b;
+        d = a | b;
+        e = a ^ b;
+        f = ~a;
+        System.out.println("Ans is :"+c);
+        System.out.println("Ans is :"+d);
+        System.out.println("Ans is :"+e);
+        System.out.println("Ans is :"+f);
+    }
+}
+
+
+
+
+------------------------------------------
+
+
+
+oprator 
+
+
+
+public class Operator {
+    public static void main(String[] args) {
+        int a =5;
+        int b;
+        System.out.println("a is:"+a);
+        b=a++;
+         System.out.println("a is:"+a);
+         System.out.println("b is:"+b);
+        b=++a;
+         System.out.println("a is:"+a);
+         System.out.println("b is:"+b);
+        b=a--;
+         System.out.println("a is:"+a);
+         System.out.println("b is:"+b);
+        b=--a;
+         System.out.println("a is:"+a);
+         System.out.println("b is:"+b);
+}
+}
+
+
+
+
+------------------------------------------
+
+
+
+                                          reverse 
+
+
+
+public class Reverse {
+    public static void main(String[] args) {
+        int a =12345;
+        System.out.print(a%10);
+        a=a/10;
+        System.out.print(a%10);
+        a=a/10;
+        System.out.print(a%10);
+        a=a/10;
+        System.out.print(a%10);
+        a=a/10;
+        System.out.print(a%10);
+        a=a/10;
+}
+}
+
+
+
+-------------------------------
+
+
+swap 
+
+
+
+public class Swap {
+    public static void main(String[] args) {
+        int a = 10;
+        int b = 20;
+        int c = 30;
+
+        System.out.println("Before swap: a = " + a + ", b = " + b + ", c = " + c);
+        
+        a = a ^ b ^ c; 
+        b = a ^ b ^ c; 
+        c = a ^ b ^ c; 
+        a = a ^ b ^ c; 
+
+        System.out.println("After swap:  a = " + a + ", b = " + b + ", c = " + c);
+    }
+}
+
+
+
+------------------------------------------
+
+
+
+
+digit 
+
+
+
+
+
+import java.util.*;
+class Digit {
+    public static void main(String[] args) {
+        Scanner sc=new Scanner(System.in);
+        System.out.print("Enter the number:");
+         int n=sc.nextInt();
+        if(n<10){
+            System.out.println("Single digit is "+n);
+        }else if(n>=10 && n<100){
+            System.out.println("Double digit is "+n);
+        }else{
+            System.out.println("Out of range :"+n);
+        }
+    }
+}
+
+
+
+
+
+--------------------------------------
+
+
+
+asciii   
+
+
+import java.util.*;
+class ASCII {
+    public static void main(String[] args) {
+        Scanner sc=new Scanner(System.in);
+        char ch=sc.next().charAt(0);
+        int a=ch;
+        System.out.print(ch+"  -  ASCII is :"+a);
+
+    }
+}
+
+
+
+-----------------------------------------
+
+
+
+identify the character 
+
+
+
+
+import java.util.*;
+class Main {
+    public static void main(String[] args) {
+        Scanner sc=new Scanner(System.in);
+        System.out.print("Enter the value :");
+        char ch=sc.next().charAt(0);
+        if(ch>='A' && ch<='Z'){
+            System.out.print("capital letter thalaaaaaa"+ch);
+        }else if(ch>='a' && ch<='z'){
+            System.out.print("small letter bruhhhhh :"+ch);
+        }else if(ch>='0' && ch<='9'){
+            System.out.print("it is numeric yaaaaaarrrrrrr :"+ch);
+        }else{
+        System.out.print("Special character novvvvvvvv :"+ch);
+        }
+    }
+}
+
+
+
+
+
+------------------------------------------
+
+
+
+vowel 
+
+
+
+
+import java.util.*;
+class Vowel {
+    public static void main(String[] args) {
+        Scanner sc=new Scanner(System.in);
+        System.out.print("Enter the value :");
+        char ch=sc.next().charAt(0);
+        switch(ch){
+            case 'a':
+             case 'e':
+              case 'i':
+               case 'o':
+                case 'u':
+                 case 'A':
+                  case 'E':
+                   case 'I':
+                    case 'O':
+                     case 'U':
+                     System.out.print(ch+"thisssss issss annn vowelllll !!!!!");
+                     break;
+                     default :
+                     System.out.println("ooopssssss it an normal alphabet saaaalaaaa");
+                     break;
+        }
+    }
+}
+
+
+
+
+
+----------------------------------------
+
+
+month 
+
+
+
+
+import java.util.*;
+class Month {
+    public static void main(String[] args) {
+        Scanner sc=new Scanner(System.in);
+        System.out.print("Enter the month :");
+        String month=sc.next();
+        switch(month){
+            case "jan":
+             case "feb":
+              case "decem":
+              System.out.print("wowwwwww  !!! its ann winter season");
+              break;
+               case "march":
+                case "april":
+                 case "may":
+                  case "june":
+                  System.out.print("thisssss issss annn summerrrr season ");
+                  break;
+                   case "july":
+                    case "august":
+                     case "sept":
+                     System.out.print("jollyyyyy this is monsooonnnnn ");
+                     break;
+                     case "oct":
+                      case "nov":
+                      System.out.println("ooopssssss itss annnn post-monsonnnnn ");
+                      break;
+                      default:
+                      System.out.println("what is this its not an month can't u see it ");
+                      break;
+        }
+    }
+}
+
+
+
+---------------------------------------------
+
+
+
+big 
+
+
+
+
+import java.util.*;
+class Big{
+    public static void main(String[] args) {
+        Scanner sc=new Scanner(System.in);
+        System.out.print("enter a :");
+        int a =sc.nextInt();
+        System.out.print("enter b :");
+        int b =sc.nextInt();
+        String output=a>b?"a is periyavan":"b is periyavan ";
+        System.out.print("the final theerpu is : "+output);
+    }
+}
+
+
+
+-------------------------------------
+
+
+
+largest 
+
+
+
+import java.util.*;
+class Largest {
+    public static void main(String[] args) {
+        Scanner sc=new Scanner(System.in);
+        System.out.print("enter a :");
+        int a =sc.nextInt();
+        System.out.print("enter b :");
+        int b =sc.nextInt();
+        System.out.print("enter c :");
+        int c=sc.nextInt();
+        String output=a>b?a>c?"a is periyavan":"c is periyavan":b>c?"b is periyavan":"c is periyavan";
+        System.out.print("the final theerpu is : "+output);
+    }
+}
+
+
+
+
+-------------------------------------------
+
+
+for 
+
+
+import java.util.*;
+class For {
+    public static void main(String[] args) {
+        Scanner sc=new Scanner(System.in);
+        System.out.print("enter a :");
+        int a =sc.nextInt();
+        for (int i=0;i<=a;i++){ 
+        System.out.println(i);
+        }
+    }
+}
+
+
+
+-----------------------------------
+
+table 
+
+
+
+
+import java.util.*;
+class Table {
+    public static void main(String[] args) {
+        Scanner sc=new Scanner(System.in);
+        System.out.print("enter ramasamy(no) :");
+        int a =sc.nextInt();
+        System.out.print("enter kupusamy(table) :");
+        int b =sc.nextInt();
+        for(int i=1;i<=a;i++){
+            System.out.println(i+"*"+b+"="+(i*b));
+        }
+
+    }
+}
+
+
+
+
+---------------------------------
+
+
+
+factorial 
+
+
+
+import java.util.*;
+class Factorial  {
+    public static void main(String[] args) {
+        Scanner sc=new Scanner(System.in);
+        System.out.print("enter ramasamy(no) :");
+        int a =sc.nextInt();
+        int fact =1;
+        for(int i=1;i<=a;i++){
+            fact*=i;
+            System.out.println("the factorial of sabari is :"+fact);
+        }
+
+    }
+}
+
+
+-----------------------------------------
+
+
+
+fibonacci 
+
+
+
+
+
+import java.util.*;
+class FibonacciSeries {
+    public static void main(String[] args) {
+        Scanner sc=new Scanner(System.in);
+        System.out.print("enter ramasamy:");
+        int a =sc.nextInt();
+        int f1=1,f2=0,f3=1;
+        for(int i=1;i<=a;i++){
+            f3=f1+f2;
+            f1=f2;
+            f2=f3;
+            System.out.print(f3+"");
+        }
+
+    }
+}
+
+
+
+
+-------------------------------------
+
+
+armstrong number 
+
+
+
+
+import java.util.*;
+class ArmstrongNumber {
+    public static void main(String[] args) {
+        Scanner sc=new Scanner(System.in);
+        System.out.print("enter ramasamy:");
+        int a =sc.nextInt();
+        int sum=0,b,m;
+        m=a;
+        while(a>=1){
+            b=a%10;
+            sum=sum+(b*b*b);
+            a=a/10;
+        }
+        if(sum==m){
+            System.out.print("i am strong man");
+        }else{
+            System.out.print("i am weak man");
+        }
+
+    }
+}
+
+
+------------------------------------
+
+
+
+limit 
+
+
+
+
+import java.util.*;
+class IntegerLimit {
+    public static void main(String[] args) {
+       int max=Integer.MAX_VALUE;
+       int min=Integer.MIN_VALUE;
+
+       System.out.println("range upper limit :"+max);
+       System.out.println("range lower limit :"+min);
+    }
+}
+
+
+
+
+--------------------------------------
+
+
+
+tamil letters 
+
+
+for i in range(2944,3072):
+ print(chr(i),end='')
+
+
+
+---------------------------
+
+
+emoji 
+
+import java.util.*;
+class Emoji {
+    public static void main(String args[]) {
+        System.out.println("\uD83E\uDEF6");
+         System.out.println("\uD83D\uDC40");
+        }
+    }
+
+
+       
+
+
+------------------------------
+
+
+google meet links 
+
+google meet link 
+
+https://meet.google.com/ixh-ddzh-wfz
+
+
+Unicode characters link
+
+https://www.ssec.wisc.edu/~tomw/java/unicode.html
+
+
+Emoji link
+
+https://unicode.org/emoji/charts/full-emoji-list.html
+
+
+
+Surrogate pair calculator link
+
+https://www.russellcottrell.com/greek/utilities/SurrogatePairCalculator.htm
+
+
+
+hacker ranker assessment 
+
+https://www.hackerrank.com/contests/www-hackerrank-comngp-mindspa-weekly-assessment-10december2026/challenges/patient-id-quality-score/problem?isFullScreen=true
+
+
+
+
+------------------------------------
+
+
+solution 
+
+
+class Solution {
+    public double myPow(double x, int n) {
+        long exp = n;
+
+        if (exp < 0) {
+            x = 1 / x;
+            exp = -exp;
+        }
+
+        double res = 1;
+
+        while (exp > 0) {
+            if (exp % 2 == 1) {
+                res = res * x;
+            }
+
+            x = x * x;
+            exp = exp / 2;
+        }
+
+        return res;
+    }
+    public static void main(String[] args) {
+        Solution s = new Solution();
+
+        System.out.println(s.myPow(2.10000, 3));
+        System.out.println(s.myPow(2.00000, -2));
+    }
+}
+
+
+
+-----------------------------
+
+
+
+example of call by value 
+
+
+
+class Swap
+{
+void method(int a,int b) // Parameterized method
+{
+int temp=a;
+a=b;
+b=temp;
+}
+}
+class Main1
+{
+public static void main(String args[]) // Entry point
+{
+Swap s=new Swap();
+int a=10;
+int b=5;
+s.method(a,b);
+System.out.println("a is : " + a);
+System.out.println("b is : " + b);
+}
+}
+
+
+--------------------------------
+
+
+pattern 
+
+
+import java.util.Scanner;
+class Prg1
+{
+public static void main(String args[])
+{
+Scanner sc=new Scanner(System.in);
+System.out.print("Enter No: ");
+int no=sc.nextInt();
+for(int i = 1 ;i<=no;i++)
+{
+for(int j = 1 ;j<=i;j++)
+{
+System.out.print("*");
+}
+System.out.println();
+}
+}
+}
+
+
+
+-------------------------------------
+
+
+profiles 
+
+
+
+leet code profile 
+
+https://leetcode.com/u/S30c9Rh0g6
+
+ ----------------------------------
+
+
+prg1 
+
+
+import java.util.*;
+class Main
+{
+public static void main(String args[])// Step 1
+{ 
+Scanner sc=new Scanner(System.in);
+System.out.print("Enter No : " );
+int no=sc.nextInt();
+
+for(int i=1;i<=no;i++) // outer for
+{
+	for(int j=1;j<=no;j++) // inner for 
+	{
+	if(i==1 || j==1 || i==no || j==no)
+		System.out.print("* ");
+	else
+		System.out.print("  ");
+        } // j++ 
+	System.out.println();
+} // i++
+}
+}
+
+
+-------------------------------
+
+
+prg2 
+
+
+import java.util.*;
+class Main
+{
+public static void main(String args[])// Step 1
+{ 
+Scanner sc=new Scanner(System.in);
+System.out.print("Enter No : " );
+int no=sc.nextInt();
+
+for(int i=1;i<=no;i++) // outer for
+{
+	for(int j=1;j<=no;j++) // inner for 
+	{
+	if(i==j)
+		System.out.print("* ");
+	else
+		System.out.print("  ");
+        } // j++ 
+	System.out.println();
+} // i++
+}
+}
+
+
+---------------------------------
+
+
+
+prg 3 
+
+
+import java.util.*;
+class Main
+{
+public static void main(String args[])// Step 1
+{ 
+Scanner sc=new Scanner(System.in);
+System.out.print("Enter No : " );
+int no=sc.nextInt();
+
+for(int i=1;i<=no;i++) // outer for
+{
+	for(int j=1;j<=no;j++) // inner for 
+	{
+	if(i==j || (i+j)==no+1)
+		System.out.print("* ");
+	else
+		System.out.print("  ");
+        } // j++ 
+	System.out.println();
+} // i++
+}
+}
+
+
+
+---------------------------------
+
+
+prg 4 
+
+
+
+import java.util.*;
+class Main
+{
+public static void main(String args[])// Step 1
+{ 
+Scanner sc=new Scanner(System.in);
+System.out.print("Enter No : " );
+int no=sc.nextInt();
+
+for(int i=1;i<=no;i++) // outer for
+{
+	int a=65;
+	for(int j=1;j<=i;j++) // inner for 
+	{
+		System.out.print((char)a+" ");
+        	a++;
+        } // j++ 
+	System.out.println();
+} // i++
+}
+}
+
+
+------------------------------
+
+
+prg 5 
+
+
+
+import java.util.*;
+class Main
+{
+public static void main(String args[])// Step 1
+{ 
+Scanner sc=new Scanner(System.in);
+System.out.print("Enter No : " );
+int no=sc.nextInt();
+int a=65;
+for(int i=1;i<=no;i++) // outer for
+{
+	for(int j=1;j<=i;j++) // inner for 
+	{
+		System.out.print((char)a++ +" ");
+        } // j++ 
+	System.out.println();
+} // i++
+}
+}
+
+
+------------------------------
+
+
+prg 6 
+
+
+
+import java.util.*;
+class Main
+{
+public static void main(String args[])// Step 1
+{ 
+Scanner sc=new Scanner(System.in);
+System.out.print("Enter No : " );
+int no=sc.nextInt();
+int a=65;
+for(int i=1;i<=no;i++) // outer for
+{
+	for(int j=1;j<=i;j++) // inner for 
+	{
+		System.out.print((char)a+" ");
+        } // j++ 
+	System.out.println("");
+    a++;
+} // i++
+}
+}
+
+
+
+----------------------------------------
+
+
+
+prg 7 
+
+
+import java.util.*;
+class Main
+{
+public static void main(String args[])// Step 1
+{ 
+Scanner sc=new Scanner(System.in);
+System.out.print("Enter No : " );
+int no=sc.nextInt();
+int c=1;
+for(int i=0;i<no;i++) // outer for
+{
+    for(int s=i;s<=no;s++){
+        System.out.print(" ");
+    }
+	for(int j=0;j<=i;j++) // inner for 
+	{
+        if(j==0){
+            c=1;
+        }else{
+            c=c*(i-j+1)/j;
+        }
+		System.out.print(c+" ");
+        } // j++ 
+	System.out.println();
+} // i++
+}
+}
+
+
+
+--------------------------------
+
+
+array 
+
+
+// Example of Single dimensional array
+import java.util.Scanner;
+class Prg1
+{
+public static void main(String args[])// Step 1
+{
+Scanner sc=new Scanner(System.in);
+System.out.print("Enter No: ");
+int no=sc.nextInt();
+int arr[]=new int[no];
+for(int i = 0 i<no;i++)
+{
+System.out.print("Enter element in " + i + " : ");
+arr[i]=sc.nextInt();
+} // i++
+for(int i = 0 i<no;i++)
+{
+System.out.print( + arr[i] + " ");
+
+}
+}
+}
+
+
+--------------------------------
+
+
+3 dimensional 
+
+
+
+import java.util.Scanner;
+class Prg1
+{
+public static void main(String args[])// Step 1
+{
+Scanner sc=new Scanner(System.in);
+System.out.print("Enter No: ");
+int no=sc.nextInt();
+int a=1;
+int arr[][][]=new int[no][no][no];
+for(int m=0;m<no;m++)
+{
+    System.out.println("Matrix :"+m);
+for(int i = 0;i<no;i++)
+{
+    for(int j=0;j<no;j++){
+    arr[m][i][j]=a++;
+System.out.print(arr[m][i][j]+" ");
+} // i++
+System.out.println(" ");
+}
+    System.out.println("\n");
+}
+}
+}
+
+
+
+---------------------------------------
+
+
+2 dimensional 
+
+
+// Example of Single dimensional array
+import java.util.Scanner;
+class Prg1
+{
+public static void main(String args[])// Step 1
+{
+Scanner sc=new Scanner(System.in);
+System.out.print("Enter No: ");
+int no=sc.nextInt();
+int a=1;
+int arr[][]=new int[no][no];
+for(int i = 0;i<no;i++)
+{
+    for(int j=0;j<no;j++){
+    arr[i][j]=a++;
+System.out.print(arr[i][j]+" ");
+} // i++
+System.out.println(" ");
+}
+}
+}
+
+
+----------------------------------
+
+
+array 
+
+
+
+
+import java.util.Scanner;
+class Prg1
+{
+public static void main(String args[])// Step 1
+{
+Scanner sc=new Scanner(System.in);
+System.out.print("Enter No :");
+int no=sc.nextInt();
+int a=1;
+int arr1[][][]=new int[no][no][no];
+int arr2[][][]=new int[no][no][no];
+int arr3[][][]=new int[no][no][no];
+for(int m=0;m<no;m++) // Matrix
+{
+System.out.println("Matrix : " + m);
+for(int i=0;i<no;i++) // Row
+{
+for(int j=0;j<no;j++) {// Col
+arr1[m][i][j]=a;
+arr2[m][i][j]=arr1[m][i][j];
+arr3[m][i][j]=arr2[m][i][j]+arr1[m][i][j];
+System.out.print(arr3[m][i][j]+"");
+a=a+10;
+}
+System.out.println();
+}
+System.out.println("\n");
+}
+}
+}
+
+
+
+
+-----------------------------------
+
+
+based on coloumn size 
+
+
+// Example of Single dimensional array
+import java.util.Scanner;
+class Prg1
+{
+public static void main(String args[])// Step 1
+{
+Scanner sc=new Scanner(System.in);
+System.out.print("Enter No: ");
+int no=sc.nextInt();
+int a=101;
+int arr[][]=new int[no][];
+for(int i = 0;i<no;i++)
+{
+    System.out.print("Enter col "  +i+  " Size:");
+    arr[i]=new int[sc.nextInt()];
+}
+    for(int i=0;i<no;i++){
+        a=101;
+    for(int j=0;j<arr[i].length;j++){
+    arr[i][j]=a++;
+System.out.print(arr[i][j]+" ");
+} // i++
+System.out.println(" ");
+}
+}
+}
+
+
+---------------------------------
+
+
+example of array 
+
+
+import java.util.Scanner;
+class Prg1
+{
+public static void main(String args[])// Step 1
+{
+int d1[] ={101, 102, 103, 104, 105, 106, 107, 108, 109, 110}; // dense array
+int d2[] ={101,102,103,104,105};
+int d3[] ={101,102,103};
+int twodim[][]={d1,d2,d3};
+for(int i=0;i<twodim.length;i++)
+{
+for(int j=0;j<twodim[i].length;j++) //
+{
+System.out.print(twodim[i][j] + " ");
+}
+System.out.println();
+}}}
+
+
+
+
+------------------------------
+
+
+sorted array 
+
+
+import java.util.*;
+import java.util.Arrays;
+class Prg1
+{
+public static void main(String args[])// Step 1
+{
+int d1[] ={7,1,3,2,0,6}; // unsorted array
+Arrays.sort(d1);
+for(int i:d1) // enhanced for loop
+{
+System.out.print(i + " ");
+}
+}}
+
+
+-----------------------------
+
+
+class solution 
+
+
+
+class Solution {
+    public int lengthOfLastWord(String s) {
+        int i=s.length()-1;
+        int cnt=0;
+        while(i>=0 && s.charAt(i)==' ')
+        i--;
+        while(i>=0 && s.charAt(i) !=' ')
+        {
+            cnt++;
+            i--;
+    }
+    return cnt;
+    }
+}
+
+
+-----------------------------------
+
+
+stock maintanence calculation hacker ranke 
+
+
+import java.io.*;
+import java.util.*;
+
+public class Solution {
+
+    public static void main(String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int r=sc.nextInt();
+        int c=sc.nextInt();
+        int a[][]=new int[r][c];
+        for(int i=0 ; i < r ;i++){
+            for(int j=0 ; j < c ;j++){
+                a[i][j]=sc.nextInt();
+            }
+        }
+        int q = sc.nextInt();
+            for(int k=0 ; k < q ;k++){
+                int r1=sc.nextInt();
+                int c1=sc.nextInt();
+                int r2=sc.nextInt();
+                int c2=sc.nextInt();
+                int count=0;
+                for(int i = r1-1 ; i < r2 ;i++){
+                    for(int j = c1-1 ; j < c2 ;j++){
+                        if(a[i][j]==1){
+                            count++;
+                        }
+                    }
+                }
+                System.out.println(count);
+            }
+            sc.close();
+        }
+    }
+
+
+
+
+--------------------------------------
+
+
+warehouse stock maintanence hacker rank
+
+
+
+import java.io.*;
+import java.util.*;
+
+public class Solution {
+
+    public static void main(String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        int previous=sc.nextInt();
+        int count=0;
+        int sum=0;
+        for(int i=1;i<n;i++){
+            int current=sc.nextInt();
+            if(current>previous){
+                count++;
+                sum=sum+current-previous;
+            }
+            previous=current;
+        }
+        System.out.println(count+" "+sum);
+    }
+}
+
+
+
+--------------------------------------
+
+
+string la name list 
+
+
+import java.util.*;
+class Main{
+    public static void main(String args[]) 
+{
+Scanner sc=new Scanner(System.in);
+System.out.print("Enter No: ");
+int no=sc.nextInt();
+String NameList[] =new String[no];
+for(int i=0;i<no;i++)
+{
+System.out.print("Enter Name " + (i+1) + " : ");
+NameList[i]=sc.next();
+}
+for(int i=0;i<no;i++)
+{
+System.out.println("Name " + (i+1) + ":" + NameList[i]);
+}
+}
+}
+
+-----------------------------
+
+
+lower string 
+
+
+import java.util.Scanner;
+class Prg1
+{
+public static void main(String args[])// Step 1
+{
+Scanner sc=new Scanner(System.in);
+System.out.print("Enter Name in Capital: ");
+String na=sc.next(); // to scan only one word
+System.out.println(na.toLowerCase());
+}}
+
+
+
+------------------------------------
+
+class Solution {
+    public void rotate(int[][] matrix) {
+        int n=matrix.length; //
+for(int i=0;i<n;i++)
+{
+for(int j=i+1;j<n;j++)
+{
+int temp=matrix[i][j]; 
+matrix[i][j]=matrix[j][i];
+matrix[j][i]=temp;
+}
+}
+for(int i=0;i<n;i++)
+{
+int left=0,right=n-1; 
+while(left<right)
+{
+int temp=matrix[i][left];
+matrix[i][left]=matrix[i][right];
+matrix[i][right]=temp;
+left++; right--;
+}
+}
+}
+}
+
+----------------------------
+
+
+powerpoint 
+
+
+import java.util.Scanner;
+class Prg1
+{
+public static void main(String args[])// Step 1
+{
+Scanner sc=new Scanner(System.in);
+System.out.print("Enter No: ");
+int n=sc.nextInt();
+int matrix[][]=new int[n][n];
+    int r,c,num=1,pp=1;
+    for(r=0;r<(n+1)/2;r++){
+        for(c=r;c<n-r;c++){
+            matrix[r][c]=num++;
+        } for(c=r+1;c<n-r;c++){
+            matrix[c][n-r-1]=num++;
+        }for(c=n-r-2;c>=r;c--){
+            matrix[n-r-1][c]=num++;
+        }for(c=n-r-2;c>r;c--){
+            matrix[c][r]=num++;
+        }
+    }
+    System.out.println("(0,0)");
+    for(int i=0;i<n;i++){
+        for(int j=0;j<n;j++){
+            if(matrix[i][j]%11 == 0){
+                pp++;
+            System.out.print("("+i+","+j+")");
+        }
+        }
+    }
+     System.out.println("total powerpoints :"+pp);
+    
+    for(int i=0;i<n;i++){
+        for(int j=0;j<n;j++){
+            System.out.print(matrix[i][j]+" \t");
+        }
+        System.out.println();
+    }
+}
+}
+
+
+
+---------------------------
+
+final array of the 0 array
+
+
+
+import java.util.Scanner;
+class Prg1
+{
+public static void main(String args[])// Step 1
+{
+Scanner sc=new Scanner(System.in);
+System.out.print("Enter No: ");
+int n=sc.nextInt();
+int matrix[][]=new int[n][n];
+    int r,c,num=1;
+    for(r=0;r<(n+1)/2;r++){
+        for(c=r;c<n-r;c++){
+            matrix[r][c]=num++;
+        } for(c=r+1;c<n-r;c++){
+            matrix[c][n-r-1]=num++;
+        }for(c=n-r-2;c>=r;c--){
+            matrix[n-r-1][c]=num++;
+        }for(c=n-r-2;c>r;c--){
+            matrix[c][r]=num++;
+        }
+    }
+    for(int i=0;i<n;i++){
+        for(int j=0;j<n;j++){
+            System.out.print(matrix[i][j]+" \t");
+        }
+        System.out.println();
+    }
+}
+}
+
+
+-------------------------------------
+
+next step of the 0 array 
+
+
+import java.util.Scanner;
+class Prg1
+{
+public static void main(String args[])// Step 1
+{
+Scanner sc=new Scanner(System.in);
+System.out.print("Enter No: ");
+int n=sc.nextInt();
+int matrix[][]=new int[n][n];
+    int r,c,num=1;
+    for(r=0;r<(n+1)/2;r++){
+        for(c=r;c<n-r;c++){
+            matrix[r][c]=num++;
+        } for(c=r+1;c<n-r;c++){
+            matrix[c][n-r-1]=num++;
+        }for(c=n-r-2;c>=r;c--){
+            matrix[n-r-1][c]=num++;
+        }
+    }
+    for(int i=0;i<n;i++){
+        for(int j=0;j<n;j++){
+            System.out.print(matrix[i][j]+" \t");
+        }
+        System.out.println();
+    }
+}
+}
+
+
+
+------------------------------------
+
+tab space of the 0 array 
+
+
+
+
+import java.util.Scanner;
+class Prg1
+{
+public static void main(String args[])// Step 1
+{
+Scanner sc=new Scanner(System.in);
+System.out.print("Enter No: ");
+int n=sc.nextInt();
+int matrix[][]=new int[n][n];
+    int r,c,num=1;
+    for(r=0;r<(n+1)/2;r++){
+        for(c=r;c<n-r;c++){
+            matrix[r][c]=num++;
+        } for(c=r+1;c<n-r;c++){
+            matrix[c][n-r-1]=num++;
+        }
+    }
+    for(int i=0;i<n;i++){
+        for(int j=0;j<n;j++){
+            System.out.print(matrix[i][j]+" \t");
+        }
+        System.out.println();
+    }
+}
+}
+
+
+
+--------------------------------------
+
+
+0 array fill top rows 
+
+
+import java.util.Scanner;
+class Prg1
+{
+public static void main(String args[])// Step 1
+{
+Scanner sc=new Scanner(System.in);
+System.out.print("Enter No: ");
+int n=sc.nextInt();
+int matrix[][]=new int[n][n];
+    int r,c,num=1;
+    for(r=0;r<(n+1)/2;r++){
+        for(c=r;c<n-r;c++){
+            matrix[r][c]=num++;
+        }
+    }
+    for(int i=0;i<n;i++){
+        for(int j=0;j<n;j++){
+            System.out.print(matrix[i][j]+" ");
+        }
+        System.out.println();
+    }
+}
+}
+
+
+-----------------------------------------------
+
+
+0 array 
+
+
+
+import java.util.Scanner;
+class Prg1
+{
+public static void main(String args[])// Step 1
+{
+Scanner sc=new Scanner(System.in);
+System.out.print("Enter No: ");
+int n=sc.nextInt();
+int matrix[][]=new int[n][n];
+    int r,c;
+    for(int i=0;i<n;i++){
+        for(int j=0;j<n;j++){
+            System.out.print(matrix[i][j]+" ");
+        }
+        System.out.println();
+    }
+}
+}
+
+
+---------------------------------------
+
+
+greatest common divisor hacker rank 
+
+
+import java.io.*;
+import java.util.*;
+
+public class Solution {
+
+    public static void main(String[] args) {
+       Scanner sc=new Scanner(System.in);
+       
+       int n=sc.nextInt();
+       int a=sc.nextInt();
+       for(int i=1;i<n;i++){
+        int b=sc.nextInt();
+        while(b!=0){
+            int temp=b;
+            b=a%b;
+            a=temp;
+        }
+       }
+      System.out.println(a);
+        }
+       }
+
+
+----------------------------------
+
+
+count of odd and even hacker rank 
+
+import java.io.*;
+import java.util.*;
+
+public class Solution {
+
+    public static void main(String[] args) {
+       Scanner sc=new Scanner(System.in);
+       int n=sc.nextInt();
+       if(n<0){
+        n=-n;
+       }
+       int count=0;
+       int sum=0;
+       while(n>0){
+       int digit = n%10;
+       if(digit%2==0){
+         count++;
+       }else{
+        sum++;
+       }
+       n=n/10;
+       }
+       int m=count*sum;
+       System.out.println(m);
+    }
+}
+
+
+-----------------------------------
+
+
+diagonal array of matrix 
+
+class Main {
+public static void main(String args[])
+{
+     int[][] mat={{1,2,3},{4,5,6},{7,8,9}};
+        int n=mat.length;
+        int sum=0;
+        for(int i=0;i<n;i++)
+        {
+            sum=sum+mat[i][i]; // Primary sum
+            System.out.println("Primary sum : row - " + i + " col - " + i + " and  sum = " + sum);
+            sum=sum+mat[i][n-1-i]; // Secondary sum
+
+            System.out.println("secondary sum : row - " + i + " col - " + (n-1-i) + " and  sum = " + sum);
+        }
+        if(n%2==1)
+        {
+         System.out.println("Matrix Mid value :" + mat[n/2][n/2]);
+           sum=sum-mat[n/2][n/2];
+}
+        System.out.println("Sum without duplicate : "+ sum);
+    }
+}
+
+
+
+-----------------------------------------
+
+
+dob class 
+
+
+Êþº¾   4 
+  	   
+       <init> ()V Code LineNumberTable main ([Ljava/lang/String;)V 
+SourceFile Dob.java        
+Dev 12-2006     Dob java/lang/Object java/lang/System out Ljava/io/PrintStream; java/io/PrintStream  println (Ljava/lang/String;)V                	        *· ±    
+        	 
+   	   %     	² ¶ ±    
+   
+        
+    
+
+
+-----------------------------
+
+Auto unboxing 
+
+
+import java.util.Scanner;
+class AutoUnboxing
+{
+public static void main(String args[])// Step 1
+{
+    System.out.println("Auto Unboxing :"); 
+    Integer i1=new Integer(15);
+    int i=i1;
+    System.out.println(i);
+   
+    Float f1=new Float(12.50f);
+    float f=f1;
+    System.out.println(f);
+
+    Character c1=new Character('N');
+    char c=c1;
+    System.out.println(c);
+}
+}
+
+
+----------------------
+
+
+auto boxing 
+
+
+
+import java.util.Scanner;
+class Main
+{
+public static void main(String args[])// Step 1
+{
+    System.out.println("Auto boxing :"); 
+    int i=20;
+    Integer i=new Integer(i);
+    System.out.println(i);
+    float f=12.50f;
+    Float f1=new Float(f);
+    System.out.println(f1);
+    char c='N';
+    Character c1=new Character(c);
+    System.out.println(c1);
+}
+}
+
+
+--------------------------------------
+
+
+main 1 
+
+
+import java.util.Scanner;
+class Main1
+{
+public static void main(String args[])// Step 1
+{
+    System.out.println(args[1].charAt(1));
+
+}
+}
+
+
+
+---------------------------------
+
+array la 3 dimensional 
+
+
+
+import java.util.Scanner;
+class Main
+{
+public static void main(String args[])// Step 1
+{
+    int arr [][][]={{{1*1,1*2,1*3},
+                      {2*1,2*2,2*3},
+                      {3*1,3*2,3*3},
+                      {4*1,4*2,4*3}},
+                     {{5*1,5*2,5*3},
+                      {6*1,6*2,6*3},
+                      {7*1,7*2,7*3},
+                      {8*1,8*2,8*3}}};
+    System.out.println(arr [1][1][1]);
+
+}
+}
+
+
+
+--------------------------------------------
+
+
+
+string operation using parse 
+
+
+
+
+import java.util.Scanner;
+class Main
+{
+public static void main(String args[])// Step 1
+{
+Scanner sc=new Scanner(System.in);
+System.out.print("Enter a : ");
+String a=sc.next(); // 10
+System.out.print("Enter b : ");
+String b=sc.next(); // 5
+int Ans=Integer.parseInt(a)+Integer.parseInt(b); // 105
+System.out.println("Answer is : " + Ans);
+}
+}
+
+
+-----------------------------
+
+
+dob 
+
+
+class Dob{
+public static void main(String []args){
+System.out.println("Dev 12-2006");
+}
+}
+
+
+----------------------------------
+
+
+string comparison 
+
+
+import java.util.*;
+class Main
+{
+public static void main(String args[])// Step 1
+{
+Scanner sc=new Scanner(System.in);
+String ename=" Vijaya Nagarajan ";
+String company="Zoho";
+String email="vijaya@zoho.com";
+String password="Java@123";
+String msg="Welcome to Zoho Corporation";
+String fileName="Resume.pdf";
+System.out.println("Length of name :"+ename.length());
+System.out.println("Length of name :"+ename.trim().length());
+String s=ename.trim();
+System.out.println("Length of name:"+ename.charAt(ename.trim().length()-1));
+System.out.println("Substring 1:"+email.substring(7));
+System.out.println("Substring 2:"+email.substring(7,11));
+System.out.println("Substring 3:"+email.substring(7,email.length()));
+System.out.println("Starts With?"+msg.startsWith("We"));
+System.out.println("Ends With?"+fileName.endsWith("pdf"));
+System.out.println("----------------string comparison--------------------");
+System.out.println(password =="Java@123");
+System.out.println(password.equals("Java@123"));
+System.out.println(password.equals("Java@123"));
+System.out.println(password.equalsIgnoreCase("Java@123"));
+System.out.println(email.replace("zoho","gmail"));
+String ipaddress="120.01.01.155";
+System.out.println(ipaddress.replace(".","-"));
+System.out.println(email.indexOf("@"));
+System.out.println(msg.lastIndexOf("o"));
+System.out.println(company.concat(" Pvt Ltd"));
+}
+}
+
+
+-------------------------------
+
+ string la panura operations 
+
+
+
+import java.util.*;
+class Main
+{
+public static void main(String args[])// Step 1
+{
+Scanner sc=new Scanner(System.in);
+String ename=" Vijaya Nagarajan ";
+String company="Zoho";
+String email="vijaya@zoho.com";
+String password="Java@123";
+String msg="Welcome to Zoho Corporation";
+String fileName="Resume.pdf";
+System.out.println("Length of name :"+ename.length());
+System.out.println("Length of name :"+ename.trim().length());
+String s=ename.trim();
+System.out.println("Length of name:"+ename.charAt(ename.trim().length()-1));
+System.out.println("Substring 1:"+email.substring(7));
+System.out.println("Substring 2:"+email.substring(7,11));
+System.out.println("Substring 3:"+email.substring(7,email.length()));
+System.out.println("Starts With?"+msg.startsWith("We"));
+System.out.println("Ends With?"+fileName.endsWith("pdf"));
+
+}
+}
+
+---------------------------------------
+
+ constructor 
+
+
+class Main
+{
+public static void main(String args[]) // args is an array object
+{
+Integer i1=new Integer(100);
+Integer i2 = new Integer("100");
+Float f1 = new Float(100.50f);
+Float f2 = new Float("100.50");
+Float f3 = new Float(100.50d);
+Double d1=new Double (100.50); 
+Double d2 =new Double("100.50d");
+Character c1 = new Character('N'); 
+Character c2 = new Character("NGP");
+}
+}
+
+
+
+----------------------------------
+compile time errors
+
+
+1. Missing semicolon.
+2. Missing brackets in classes or methods.
+3. Missing double quotes in strings.
+4. Use of undeclared variables.
+5. Incompatible types in assignments/initialization.
+6. Bad reference to objects.
+7. Use of = in place of ==operator.
+8. An attempt to access a nonexisting file(FileNotFoundException).
+
+
+------------------------------------
+
+Run-time Error:
+
+
+Sometimes a program may compile successfully creating the .clas file but may not run properly.
+Such programs may produce wrong results due to wrong logic. 
+
+1. Dividing by zero(ArithmeticException).
+2. Accessing an element that is out of bounds of an array (ArrayIndexOutOfBoundsException).
+3. Trying to store a value an array of an incompatible class or type(ArrayStoreException).
+4. Passing a parameter that is not a valid range or value for a method.
+5. Converting invalid string to a number.*/
+
+--------------------------------------------
+
+valid and invalid Exception handling 
+
+
+import java.util.*;
+class Main
+{
+public static void main(String args[]) // args is an array object
+{
+Scanner sc=new Scanner(System.in);
+int invalid=0,valid=0,num;
+for(int i=0;i<args.length;i++)
+{
+try
+    {
+        num=Integer.parseInt(args[i]);
+        valid++;
+    }catch(Exception ex){
+        invalid++;
+        continue;
+    }
+}
+    System.out.println("Valid numbers :"+valid);
+    System.out.println("Invalid numbers :"+invalid);
+}
+}
+
+
+---------------------------------------------------
+
+exception handling 
+
+
+
+import java.util.*;
+class Main
+{
+public static void main(String args[]) // args is an array object
+{
+Scanner sc=new Scanner(System.in);
+System.out.print("Enter No : ");
+int a=sc.nextInt();
+try
+{
+int c = a/0;
+System.out.println("Ans: " +c );
+}
+catch(Exception ex)
+{
+System.out.println(ex.getMessage());
+int c=a/2;
+System.out.println("Ans2 :"+c);
+}
+System.out.println("Hello.......");
+}
+}
+
+
+
+-----------------------------------------
+
+
+import java.util.*;
+class Main
+{
+public static void main(String args[]) // args is an array object
+{
+Scanner sc=new Scanner(System.in);
+try{
+    int arr[] ={10,5};
+    int b=5;
+    int c=arr[0]/(arr[2]-b);
+    System.out.println("c is :"+c);
+}catch(ArrayIndexOutOfBounds ex){
+    System.out.println("indexx error");
+}catch(ArithimeticException ex){
+    System.out.println("Divide by zero error ");
+}
+}
+}
+
+
+------------------------------------
+
+
+without the finally block 
+
+
+
+import java.util.*;
+class Main
+{
+public static void main(String args[]) // args is an array object
+{
+Scanner sc=new Scanner(System.in);
+try{
+    int a=10;
+    int b=5;
+    int c=a/b;
+    System.out.println("c is :"+c);
+}catch(ArithimeticException ex){
+    System.out.println("Divide by zero error ");
+}
+    System.out.println("After catch block");
+}
+}
+
+
+-------------------------------------------
+
+with the finally block 
+
+
+class Main
+{
+public static void main(String args[])
+{         
+try
+{
+int a=10;
+int b=0;
+int c=a/b;
+System.out.println("c is : " + c);
+} 
+catch(ArithmeticException ex)
+{
+System.out.println("Divide by zeroooo error");
+}
+finally
+{
+System.out.println("After Catch Block");
+}
+}  
+ }
+
+
+--------------------------------
+
+age calculations 
+
+
+
+class Main
+{
+   public static void main(String args[])
+{
+try
+{
+int age=125;
+if(age >= 120)
+{
+throw new Exception("Invalid Ageeeee ...");
+}
+else
+{
+System.out.println("Valid Age");
+}
+}
+catch(Exception ex)
+{
+System.out.println(ex.getMessage());
+}
+}}
+
+
+------------------------------------
+
+
+class Main
+{
+public static void main(String args[])
+{
+char c='A';
+System.out.println(c-'0');
+c='a';
+System.out.println(c-'0');
+c='1';
+System.out.println(c-'0');
+c='A';
+System.out.println(c-'B');
+c='a';
+System.out.println(c-'c'); 
+}}
+
+
+--------------------------
+
+leet code 
+
+class Solution {
+public String addStrings(String num1, String num2) {
+StringBuilder sb=new StringBuilder();
+int i=num1.length()-1;
+int j=num2.length()-1;
+int c=0;
+    while(i>=0 || j>=0 || c>=0){
+        int v1= i>=0?num1.charAt(i--)-'0':0;
+        int v2= j>=0?num2.charAt(j--)-'0':0;
+
+        int sum=v1+v2+c;
+        sb.append(sum%10);
+        c=sum/10;
+    }
+    return sb.reverse().toString();
+}
+}
+
+------------------------------------
+
+sum,max,min prg
+
+import java.util.*;
+class Main {
+    public static void main(String[] args) {
+        Scanner sc=new Scanner(System.in);
+        System.out.println(Integer.sum(10,20));
+        System.out.println(Integer.max(10,20));
+        System.out.println(Integer.min(10,20));
+        
+    }
+}
+
+
+-------------------------------------
+
+
+Arraylist supports duplicate elements
+
+import java.util.*;
+class Main {
+    public static void main(String[] args) {
+        Scanner sc=new Scanner(System.in);
+        ArrayList lst=new ArrayList();
+        System.out.println(" Enter no:");
+        int no=sc.nextInt();
+
+        for(int i=1;i<=no;i++){
+            System.out.print("Enter Elements "+i+ ":");
+            lst.add(sc.next());
+        }
+        for(Object o:lst)
+            System.out.println(o.toString());
+    }
+}
+
+
+------------------------------------
+
+ArrayList  
+
+import java.util.ArrayList;
+import java.util.*;
+class Main {
+    public static void main(String[] args) {
+        Scanner sc=new Scanner(System.in);
+        ArrayList<Integer> lst=new ArrayList();
+        System.out.print(" Enter no:");
+        int no=sc.nextInt();
+
+        for(int i=1;i<=no;i++){
+            System.out.print("Enter Elements "+i+ ":");
+            lst.add(sc.nextInt());
+        }
+        for(Object o:lst)
+            System.out.println(o.toString());
+    }
+}
+
+
+---------------------------------
+
+to store multiple values in an arraylist 
+
+import java.util.*;
+class Main {
+    public static void main(String args[]) {
+        Scanner sc = new Scanner(System.in);
+        ArrayList<Integer> list = new ArrayList<>();
+        System.out.print("Enter No: ");
+        int no = sc.nextInt();
+        for (int i = 1; i <= no; i++) {
+            System.out.print("Enter Elements " + i + " : ");
+            list.add(sc.nextInt());
+        }
+        ArrayList<String> list1 = new ArrayList<>();
+        System.out.print("Enter No: ");
+        int no1 = sc.nextInt();
+        for (int i = 1; i <= no1; i++) {
+            System.out.print("Enter Elements " + i + " : ");
+            list1.add(sc.next());
+        }
+        List<Object> obj = new ArrayList<>();
+        obj.add(list);
+        obj.add(list1);
+        for (Object o : obj) {
+            System.out.println(o.toString());
+        }
+        sc.close();
+    }
+}
+
+
+-------------------------------------
+
+to search the elements in an array 
+
+
+import java.util.*;
+class Main {
+    public static void main(String args[]) {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter No: ");
+        int no = sc.nextInt();
+        sc.nextLine();
+        ArrayList<String> list1 = new ArrayList<>();
+        for (int i = 1; i <= no; i++) {
+            System.out.print("Enter Name " + i + ": ");
+            list1.add(sc.nextLine());
+        }
+        System.out.println("Students List: " + list1);
+        System.out.print("Enter name to remove: ");
+        list1.remove(sc.nextLine());
+        System.out.println("List after removed students: " + list1);
+        Collections.sort(list1);
+        System.out.println("List after Sorted students: " + list1);
+        Collections.reverse(list1);
+        System.out.println("List after reversed students: " + list1);
+        System.out.println("Total students: " + list1.size());
+        System.out.print("Enter index to get Student: ");
+        int idx = sc.nextInt();
+        if (idx >= 0 && idx < list1.size()) {
+            System.out.println("Searched Student: " + list1.get(idx));
+        } else {
+            System.out.println("Invalid Index");
+        }
+        sc.close();
+    }
+}
+
+
+--------------------------------------
+
+
+import java.util.*;
+import java.util.ArrayList;
+class Main {
+   {
+public static void main(String args[])
+{
+Scanner sc=new Scanner(System.in);
+System.out.print("Enter No: ");
+int no=sc.nextInt();
+sc.nextLine();
+ArrayList<String> Ist1=new ArrayList<>();
+for(int i=1;i<=no;i++)
+{
+System.out.print("Enter Name " + i + ": ");
+lst1.add(sc.nextLine());
+}
+System.out.println("Students List: " +lst1);
+for(int i=1;i<=5;i++)
+{
+Collections.shuffle(lst1);
+System.out.println("List after Shuffle: " + lst1);
+}
+    }
+}
+
+
+
+--------------------------------------
+
+
+import java.util.ArrayList;
+import java.util.Scanner;
+import java.util.Collections;
+import java.util.Arrays;
+class Main
+{
+public static void main(String args[])
+{
+Scanner sc=new Scanner(System.in);
+String[] s={"CC","BB","AA","DD","EE"};
+    
+ArrayList<String> lst=new ArrayList<>(Arrays.asList(s));
+Collections.sort(lst);
+System.out.println("List after Shuffle: " + lst);
+Collections.reverse(lst);
+System.out.println("List after Sort:" +lst);
+}
+}
+
+
+--------------------------------------
+
+
+import java.util.*;
+class Main
+{
+public static void main(String args[])
+{
+Scanner sc=new Scanner(System.in);
+ArrayList<String> lst=new ArrayList<>();
+lst.add("AA");
+lst.add("BB");
+lst.add("CC");
+lst.add("DD");
+String[] arr = new String[lst.size()];
+lst.toArray(arr);
+String[] s={"CC","BB","AA","DD","EE"};
+for(String a:arr)
+System.out.println("Name: " +a);
+}
+}
+
+
+
+------------------------------------------
+
+student details 
+
+
+import java.util.HashMap;
+import java.util.Scanner;
+class Main
+{
+public static void main(String args[])
+{
+Scanner sc=new Scanner(System.in);
+HashMap<Integer,String> stu=new HashMap<>();
+stu.put(4001,"Navin");
+stu.put(4002,"hashil");
+stu.put(4003,"vidul");
+stu.put(4004,"fivish");
+    
+System.out.println("Student details :" +stu);
+System.out.println("Student keys :" +stu.keySet());
+System.out.println("Student Values :" +stu.values());
+System.out.println("Contains REg No:" +stu.containsKey(4004));
+
+    
+}
+}
+
+
+----------------------------------
+
+
+to store the dept details 
+
+
+import java.util.ArrayList;
+import java.util.List;
+import java.util.*;
+class Main
+{
+public static void main(String args[])
+{
+Scanner sc=new Scanner(System.in);
+List<String> csbs=new ArrayList<>();
+csbs.add("vidhya varshini A");
+csbs.add("vidul S");
+csbs.add("vishnu karthikeyan");
+csbs.add("visithra");
+
+List<String> ece=new ArrayList<>();
+ece.add("bavana shree");
+ece.add("bala chitra");
+ece.add("dhanushree");
+ece.add("dharani");
+
+System.out.println("CSBS List:" +csbs);
+System.out.println("ECE List:" +ece);
+
+List<List<String>> dept=new ArrayList<>();
+
+dept.add(csbs);
+dept.add(ece);
+System.out.println("All List:" +dept);
+
+}
+}
+
+
+---------------------------------------------
+
+linked list 
+
+import java.util.LinkedList;
+import java.util.List;
+import java.util.*;
+class Main
+{
+public static void main(String args[])
+{
+Scanner sc=new Scanner(System.in);
+LinkedList<String> stu=new LinkedList<>();
+stu.add("vidhya varshini A");
+stu.add("vidul S");
+stu.add("vishnu karthikeyan");
+stu.add("visithra");
+
+System.out.println("All List:" +stu);
+
+}
+}
+
+
+--------------------------------------
+
+add first and last 
+
+import java.util.LinkedList;
+import java.util.List;
+import java.util.*;
+class Main
+{
+public static void main(String args[])
+{
+Scanner sc=new Scanner(System.in);
+LinkedList<String> stu=new LinkedList<>();
+stu.add("vidhya varshini A");
+stu.add("vidul S");
+stu.add("vishnu karthikeyan");
+stu.add("visithra");
+
+System.out.println("All List:" +stu);
+stu.addFirst("TTF");
+stu.addLast("Jason");
+
+System.out.println("All List:" +stu);
+}
+}
+
+
+------------------------------------
+
+Linked Hash Set 
+
+
+import java.util.LinkedList;
+import java.util.List;
+import java.util.*;
+class Main
+{
+public static void main(String args[])
+{
+Scanner sc=new Scanner(System.in);
+HashSet<String> a=new HashSet<>();
+a.add("vidhya varshini A");
+a.add("vidul S");
+a.add("vishnu karthikeyan");
+a.add("visithra");
+System.out.println("List1 :" +a);
+
+HashSet<String> b=new HashSet<>();
+b.add("a");
+b.add("S");
+b.add("n");
+b.add("i");
+System.out.println("List2 :" +b);
+
+LinkedList<HashSet<String>> stu=new LinkedList<>();
+
+stu.add(a);
+stu.add(b);
+    
+System.out.println("All List:" +stu);
+}
+}
+
+
+
+--------------------------------
+
+vijraj GitHub id 
+
+
+https://github.com/VijayaMithun/NGP-Dec-2026
+
+
+-------------------------------------
+
+Streams in java example
+
+import java.util.Arrays;
+class Main
+{
+public static void main(String args[])
+{
+int arr[]={10,20,30,40,50};
+Arrays.stream(arr).forEach(System.out::println);
+}
+}
+
+
+----------------------------------------
+
+stream for 50 numbers 
+
+
+import java.util.Arrays;
+import java.util.stream.IntStream;
+class Main
+{
+public static void main(String args[])
+{
+int arr[]=IntStream.range(1,50).toArray();
+System.out.println(Arrays.toString(arr));
+}
+}
+
+
+----------------------------------------
+
+even of stream array 
+
+
+import java.util.Arrays;
+import java.util.stream.IntStream;
+class Main
+{
+public static void main(String args[])
+{
+int arr[]=IntStream.range(1,50).toArray();
+int res[]=Arrays.stream(arr).filter(n->n%2==0).toArray();
+System.out.println(Arrays.toString(res));
+}
+}
+
+ 
+----------------------------------
+
+
+for odd number of the stream 
+
+
+import java.util.Arrays;
+import java.util.stream.IntStream;
+class Main
+{
+public static void main(String args[])
+{
+int arr[]=IntStream.range(1,50).toArray();
+
+int res[]=Arrays.stream(arr).filter(n->n%2==0).toArray();
+System.out.println(Arrays.toString(res));
+}
+}
+
+// For odd numbers 
+Arrays.stream(arr).filter(n->n%2!=0).forEach(System.out::println);
+
+
+
+
+------------------------------------
+
+sum and max of stream 
+
+
+import java.util.Arrays;
+import java.util.stream.IntStream;
+class Main
+{
+public static void main(String args[])
+{
+
+System.out.println("Sum is :"+Arrays.stream(IntStream.range(1,10).toArray()).sum());
+
+System.out.println("Max is :"+Arrays.stream(IntStream.range(1,50).toArray()).max().getAsInt());
+}
+}
+
+
+--------------------------------
+
+map of stream 
+
+import java.util.Arrays;
+import java.util.stream.IntStream;
+class Main
+{
+public static void main(String args[])
+{
+int[]arr={2,3,4,5,6};
+    Arrays.stream(arr).map(n->n*n).forEach(System.out::println);
+}
+}
+
+-----------------------------------
+
+filter of stream 
+
+import java.util.Arrays;
+import java.util.stream.IntStream;
+class Main
+{
+public static void main(String args[])
+{
+int[]arr={2,3,4,5,6};
+    Arrays.stream(arr).map(n->n*n).filter(n->n>=10).forEach(System.out::println);
+}
+}
+
+------------------------------------
+
+
+using math.abs
+
+
+import java.util.Arrays;
+import java.util.stream.IntStream;
+class Main
+{
+public static void main(String args[])
+{
+int[]arr={2,3,4,5,6};
+    Arrays.stream(arr).map(n->Math.abs(n)).forEach(System.out::println);
+}
+}
+
+
+-------------------------------
+
+
+distinct 
+
+
+import java.util.Arrays;
+import java.util.stream.IntStream;
+class Main
+{
+public static void main(String args[])
+{
+int[]arr={10,20,30,40,10,20,50};
+    Arrays.stream(arr).distinct().forEach(System.out::println);
+}
+}
+
+
+------------------------------------
+
+oops basic program 
+
+
+class Main{
+    public static void main(String[]args){
+        Emp e = new Emp();
+        e.display();
+    }
+}
+class Emp
+{
+void display()
+{
+    System.out.println("From method");
+}
+}
+
+
+------------------------------------
+
+employee details 
+
+
+
+class Main{
+    public static void main(String[]args){
+        Emp e = new Emp();
+        e.input(4001,200000,"Arul");
+        e.display();
+    }
+}
+class Emp // Emp - name of class
+{
+int eno,sal; // instance variable
+String ename; // instance variable
+void input(int e, int s, String na)
+{
+eno=e;
+sal=s;
+ename=na;
+}
+void display()
+{
+System.out.println("Emp No : " + eno);
+System.out.println("Emp Sal : " + sal);
+System.out.println("Emp Name: " + ename);
+}
+}
+
+
+---------------------------------------
+
+
+multiple details storage
+
+
+import java.util.*;
+class Main{
+    public static void main(String[]args){
+        Scanner sc=new Scanner(System.in);
+        System.out.print("Enter no:");
+        int no=sc.nextInt();
+        Emp [] e = new Emp[no];
+        for(int i=0;i<no;i++){
+        System.out.print("reg no :");
+        int r=sc.nextInt();
+        System.out.print("salary :");
+        int s=sc.nextInt();
+        System.out.print("name :");
+        String na=sc.nextLine();
+        e[i]=new Emp();
+        e[i].input(r,s,na);
+        sc.nextLine();
+        }
+        for(int i=0;i<no;i++){
+            e[i].display();
+        }
+    }
+}
+class Emp // Emp - name of class
+{
+int eno,sal; // instance variable
+String ename; // instance variable
+void input(int e, int s, String na)
+{
+eno=e;
+sal=s;
+ename=na;
+}
+void display()
+{
+System.out.println("Emp No : " + eno);
+System.out.println("Emp Sal : " + sal);
+System.out.println("Emp Name: " + ename);
+}
+}
+
+
+-------------------------------------
+
+using this keyword 
+
+import java.util.Scanner;
+class Main
+{
+public static void main(String args[])
+{
+Scanner sc=new Scanner(System.in);
+Emp e=new Emp();
+System.out.print("Enter Name :");
+String na=sc.nextLine();
+System.out.print("Enter Regno :");
+int r=sc.nextInt();
+System.out.print("Enter Salary :");
+int s=sc.nextInt();
+e.input(r,s,na);
+e.display();
+  
+}}
+class Emp // Emp - name of class
+{
+int eno,sal; // instance variable
+String ename; // instance variable
+void input(int eno,int sal,String ename)
+{
+this.eno=eno; // this refers current object
+this.sal=sal;
+this.ename=ename;
+} 
+void display()
+{
+System.out.println("Emp No : " + eno);
+System.out.println("Emp Sal : " + sal);
+System.out.println("Emp Name : " + ename);
+}
+} 
+
+
+
+--------------------------------
+
+
+               LINKEDHASHSET PROGRAM:
+
+import java.util.LinkedHashSet;
+
+class Main {
+    public static void main(String[] args) {
+
+        LinkedHashSet<Integer> set = new LinkedHashSet<>();
+
+        set.add(10);
+        set.add(20);
+        set.add(30);
+        set.add(40);
+        set.add(20);
+
+        for (int num : set) {
+            System.out.print(num + " ");
+        }
+    }
+}
+-----------------------------------------------------------------
+
+lIST PRG:
+
+
+import java.util.*;
+
+class Main {
+    public static void main(String args[]) {
+
+        Scanner sc = new Scanner(System.in);
+       List<String> csbs = new ArrayList<>();
+        csbs.add("VIDHYA VARSINI A");
+        csbs.add("VIDUL S");
+        csbs.add("VISHNU KARTHIKEYAN G");
+        csbs.add("VISITHRA R");
+        csbs.add("RAHUL D L");
+
+        List<String> ece = new ArrayList<>();
+        ece.add("BAAVANA SREE K S");
+        ece.add("BALA CHITRA V");
+        ece.add("DANUSHREE S");
+        ece.add("DHARANI N");
+        ece.add("DHARSHANA K G");
+
+        System.out.println("CSBS List : " + csbs);
+        System.out.println("ECE List : " + ece);
+
+        List<List<String>> dept = new ArrayList<>();
+
+        dept.add(csbs);
+        dept.add(ece);
+        System.out.print("All List:"+dept);
+    }
+}
+------------------------------------------------------------
+
+Employee id:
+
+class Emp
+{
+    int empno = 1001;
+    String ename = "XYZ";
+}
+
+class Main
+{
+    public static void main(String args[])
+    {
+        Emp e = new Emp();
+
+        System.out.println(e);
+        System.out.println(e.empno);
+        System.out.println(e.ename);
+
+        System.out.println(e);
+
+        System.out.println(new Emp().empno);
+        System.out.println(new Emp().ename);
+
+        System.out.println(new Emp());
+        System.out.println(new Emp());
+    }
+}
+
+-----------------------------------x-----
+
+                                                                             Static fn:
+
+class Main
+{
+static int i=100;
+
+static void  meth() // user static method
+{
+System.out.println("i is : " + i);
+}
+static
+{
+System.out.println("Static block");
+}
+public static void main(String args[]) // predefined static method
+{
+  meth();
+}
+}
+
+--------------------------------------------------
+
+                                                                     Copy  Conctructor - 
+
+
+class Emp
+{
+    String ename;
+    int sal;
+
+    public Emp(String ename, int sal)
+    {
+        this.ename = ename;
+        this.sal = sal;
+    }
+
+    public Emp(Emp obj)
+    {
+        ename = "Mr. " + obj.ename;
+        sal = obj.sal + 5000;
+    }
+
+    void showData()
+    {
+        System.out.println("Emp Name: " + ename);
+        System.out.println("Salary : " + sal);
+    }
+}
+
+public class Main
+{
+    public static void main(String[] args)
+    {
+        Emp e1 = new Emp("ABC", 150000);
+        e1.showData();
+
+        Emp e2 = new Emp(e1);
+        e2.showData();
+    }
+}
+
+
+------------------------------------------------------
+
+
+                                       Access specifiers
+
+class A 
+{
+    int def1 = 10;
+    private int pri1 = 20;
+    protected int pro1 = 30;
+    public int pub1 = 40;
+
+    void displayA() 
+    {
+        System.out.println("Default : " + def1);
+        System.out.println("Private : " + pri1);
+        System.out.println("Protected : " + pro1);
+        System.out.println("Public : " + pub1);
+    }
+}
+
+class B extends A 
+{
+    void displayB() 
+    {
+        System.out.println("Default : " + def1);
+        System.out.println("Protected : " + pro1);
+        System.out.println("Public : " + pub1);
+    }
+}
+
+class C 
+{
+    void displayC() 
+    {
+        A obja = new A();
+        System.out.println("Default : " + obja.def1);
+        System.out.println("Protected : " + obja.pro1);
+        System.out.println("Public : " + obja.pub1);
+    }
+}
+
+class Main 
+{
+    public static void main(String args[]) 
+    {
+        System.out.println("------ A Class ---------");
+        A a = new A();
+        a.displayA();
+        System.out.println("------ B Class ---------");
+        B b = new B();
+        b.displayB();
+        System.out.println("------ C Class ---------");
+        C c = new C();
+        c.displayC();
+    }
+}
+
+-  ----------------------------------------------------------
+
+              getter setterrr
+
+class Student {
+    private String name;
+    private int age;
+
+    public String getName() {
+        return name;
+    }
+
+    public void setName(String name) {
+        this.name = name;
+    }
+
+    public int getAge() {
+        return age;
+    }
+
+    public void setAge(int age) {
+        this.age = age;
+    }
+}
+
+class Main {
+    public static void main(String args[]) {
+        Student s = new Student();
+        s.setName("Rohit");
+        s.setAge(20);
+        System.out.println("Name: " + s.getName());
+        System.out.println("Age: " + s.getAge());
+    }
+}
+
+
+-------------------------------------------
+import java.util.Scanner;
+ 
+public class RomanNumbers
+{   
+    public static void main(String[] args) 
+    {
+        String[] romanSymbols = {"M", "CM", "D", "CD", "C", "XC", "L", "XL", "X", "IX", "V", "IV", "I"};
+        int[] digi = {1000, 900, 500, 400, 100, 90, 50, 40, 10, 9, 5, 4, 1};         
+        Scanner sc = new Scanner(System.in);
+         
+        System.out.println("Enter The Number Between 1 and 3999");
+         
+        int No = sc.nextInt();
+        int CNo = No;
+        String roman = "";
+         
+        if (No >= 1 && No <= 3999)
+        {
+            for (int i = 0; i < 13; i++) 
+            {
+                while(No >= digi[i])
+                {
+                    No = No - digi[i];                     
+                    roman = roman + romanSymbols[i];
+                }
+            }
+             
+            System.out.println("Roman Equivalent Of "+CNo+" is : "+roman);
+        }
+        else
+        {
+            System.out.println("Invalid Number");
+        }
+    }
+
+*------------------------------------------
+
+The string "PAYPALISHIRING" is written in a zigzag pattern on a given number of rows like this: (you may want to display this pattern in a fixed font for better legibility)
+
+P   A   H   N
+A P L S I I G
+Y   I   R
+And then read line by line: "PAHNAPLSIIGYIR"
+
+Write the code that will take a string and make this conversion given a number of rows:
+
+string convert(string s, int numRows);
+ 
+
+class Solution {
+    public String convert(String s, int numRows) {
+        if(numRows==1 || numRows>=s.length()) return s;
+
+        StringBuilder[] rows = new StringBuilder[numRows];
+
+        for(int i=0;i<numRows;i++)
+            rows[i] = new StringBuilder();
+
+        int cur=0;
+        int dir=1;
+
+        for(int i=0;i<s.length();i++){
+            rows[cur].append(s.charAt(i));
+
+            if(cur==0) dir=1;
+            else if(cur==numRows-1) dir=-1;
+
+            cur+=dir;
+        }
+
+        StringBuilder res = new StringBuilder();
+
+        for(int i=0;i<numRows;i++){
+            res.append(rows[i]);
+        }
+
+        return res.toString();
+    }
+}
+
+
+-----------------------------------------------
+                   
+                      INHERITANCE
+class Emp {
+    public void displayEmp() {
+        System.out.println("From Emp");
+    }
+}
+class Manager extends Emp {
+    public void displayMan() {
+        System.out.println("From Manager");
+    }
+}
+class Client extends Manager {
+    public void displayClient() {
+        System.out.println("Client Address");
+    }
+}
+class Location extends Manager {
+    public void displayLocation() {
+        System.out.println("Client Address");
+    }
+}
+public class Main {
+    public static void main(String[] args) {
+        Client c = new Client();
+        c.displayEmp();
+        c.displayMan();
+        c.displayClient();
+        Location l = new Location();
+        l.displayEmp();
+        l.displayMan();
+        l.displayLocation();
+    }
+}
+
+-------------------------------------------------
+
+                 Static method overloading
+
+class Emp {
+    static String name;
+    static int sal, regno;
+    static void display() {
+        System.out.println("From default static function");
+    }
+    static void display(String name) {
+        Emp.name = name;
+    }
+    static void display(int regno, int sal) {
+        Emp.regno = regno;
+        Emp.sal = sal;
+        System.out.println("Reg no : " + regno);
+        System.out.println("Name : " + name);
+        System.out.println("Salary : " + sal);
+    }
+}
+public class Main {
+    public static void main(String args[]) {
+        Emp.display();
+        Emp.display("XYZ");
+        Emp.display(1002, 250000);
+    }
+}
+
+----------------------------------
+
+                COnstructor sample method overriding
+
+class Emp
+{
+    public Emp(){
+        System.out.println("Sub base class constructor ");
+    }
+}
+class Manager extends Emp
+{
+    public Manager(){
+        System.out.println("Sub class Constructor");
+    }
+}
+class Main
+{
+    public static void main(String args[])
+    {
+        Manager m = new Manager();
+        
+    }
+}
+----------------------------------
+
+             toSting () function
+
+class Test
+{
+public String toString()
+{
+String s="This is from Test classsss";
+return s;
+}
+}
+class Main {
+public static void main(String args[]) {
+Test t=new Test();
+System.out.println(t);
+}
+}
+------------------------
+
+        Interfaces 
+interface Calculation {
+    int salcal(int sal);
+}
+
+class Emp implements Calculation {
+    public int salcal(int sal) {
+        return sal + (sal * 50 / 100);
+    }
+}
+
+class Manager implements Calculation {
+    public int salcal(int sal) {
+        return sal + (sal * 20 / 100);
+    }
+}
+
+class Main {
+    public static void main(String args[]) {
+        Calculation c;
+        Emp e = new Emp();
+        Manager m = new Manager();
+        c = e;
+        System.out.println("Emp Salary : " + c.salcal(30000));
+        c = m;
+        System.out.println("Manager Salary : " + c.salcal(30000));
+    }
+}
+*---------------------------------------------
+       
+		Lamda function
+
+interface print{
+    public int meth(int a);
+}
+
+class Main {
+    public static void main(String args[]) {
+        print p = (num) -> num+10;
+        System.out.println("Ans:"+p.meth(10));
+    }
+}
+-------------------------------------------
+
+	Samllest number infinite set
+
+class SmallestInfiniteSet {
+    PriorityQueue<Integer> pq;
+    HashSet<Integer> set;
+    int curr;
+
+    public SmallestInfiniteSet() {
+        pq = new PriorityQueue<>();
+        set = new HashSet<>();
+        curr = 1;
+    }
+
+    public int popSmallest() {
+        if (!pq.isEmpty()) {
+            int num = pq.poll();
+            set.remove(num);
+            return num;
+        }
+        return curr++;
+    }
+
+    public void addBack(int num) {
+        if (num < curr && !set.contains(num)) {
+            pq.add(num);
+            set.add(num);
+        }
+    }
+}
+	
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
